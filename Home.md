@@ -20,3 +20,11 @@ Dalam modul ini, Anda mempelajari cara kerja fungsi asli di Semantic Kernel SDK.
 * Keakraban dengan Azure dan portal Microsoft Azure.
 * Akses ke Azure OpenAI Services.
 * Pengalaman menggunakan Semantic Kernel SDK untuk membuat perintah
+
+![image](https://github.com/user-attachments/assets/1e2de7f9-e19c-4cbf-bfbb-52be5412aef3)
+
+## Ringkasan
+
+Dalam modul ini, Anda mempelajari bagaimana Semantic Kernel SDK dapat menghubungkan kode ke model bahasa besar dan menggunakan plugin untuk memperluas fungsionalitas. Anda mempelajari cara membuat dan memanggil fungsi asli dan yang melakukan tugas. Anda juga mempelajari cara mengonfigurasi opsi ketersediaan fungsi. Kerja bagus!
+
+
